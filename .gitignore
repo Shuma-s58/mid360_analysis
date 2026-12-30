@@ -1,0 +1,6 @@
+/data/raw/
+/results/
+.venv/
+__pycache__/
+*.db3
+*.zip
